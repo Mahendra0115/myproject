@@ -8,6 +8,7 @@ public class PsychologistBackendApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(PsychologistBackendApplication.class, args);
+
     }
 
 }

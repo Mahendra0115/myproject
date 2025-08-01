@@ -53,17 +53,6 @@ public class OtpService {
 
     private final Map<String, String> otpStorage = new HashMap<>();
 
-    // ----------------------    This is Genrate Otp on Email
-
-//    public void generateAndSendEmailOtp(String emailId) {
-//        String otp = generateOtp(emailId); // Your existing method
-//        otpStorage.put(emailId, otp); // Store in map
-//
-//        emailService.sendOtpEmail(emailId, otp); // Send email
-//    }
-
-
-
 
     @Autowired
     private SmsService smsService;

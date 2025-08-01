@@ -19,8 +19,11 @@ public class SecurityConfig {
         http.csrf(csrf -> csrf.disable()) // Disable CSRF for POST from Postman
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/users/signup", "/api/users/login").permitAll() // Allow both endpoints.antMatchers("/v3/api-docs/**").permitAll()
-                        .requestMatchers("/swagger-ui/**", "/v3/api-docs/**").permitAll()
                         .requestMatchers("/api/users/request-otp", "/api/users/verify-otp").permitAll() // Allow otp request & verify
+                        .requestMatchers("/api/psychologists/**").permitAll() // Allow otp request & verify
+                        .requestMatchers("/api/appointments/**").permitAll() // Allow otp request & verify
+
+                        .requestMatchers("/swagger-ui/**", "/v3/api-docs/**").permitAll()
 
                         .anyRequest().authenticated()           // 🔒 Secure other endpoints
                 ).sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
