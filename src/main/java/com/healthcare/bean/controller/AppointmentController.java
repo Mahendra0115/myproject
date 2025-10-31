@@ -24,6 +24,7 @@ public class AppointmentController {
         return ResponseEntity.ok(service.createAppointment(dto));
     }
 
+
     @GetMapping
     public ResponseEntity<List<AppointmentDTO>> getAll() {
         return ResponseEntity.ok(service.getAllAppointments());

@@ -53,7 +53,6 @@ public class UserService {
         if (!passwordEncoder.matches(loginRequest.getPassword(), user.getPassword())) {
             throw new RuntimeException("Invalid password");
         }
-
         return new LoginResponse("Login successful");
     }
 
